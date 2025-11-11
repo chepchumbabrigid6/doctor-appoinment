@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161978566959",
+    "project_id": "patadaktari-8904d",
+    "storage_bucket": "patadaktari-8904d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161978566959:android:df3b181203d1d74f7e39da",
+        "android_client_info": {
+          "package_name": "com.patadaktari.patadaktari"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmydnZIVgWJ4DY8KpaPFKqNNDNLO0NihM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
